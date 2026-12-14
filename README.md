@@ -1,49 +1,24 @@
-<p align="center">
-  <img src="public/icon.png" height="128">
-  <h1 align="center">Zsh Web (WIP)</h1>
-</p>
+# [Zsh Web](https://zsh.nelsonlai.dev)
 
-You can run commands like `ls`, `mkdir`, and `rm` on the web.
+A browser-based Zsh simulator built with TanStack Start and TypeScript.
 
-## Getting Started
+## Local development
 
-Follow these steps to run the project locally on your machine:
-
-1. Clone the repository.
+You’ll need Node.js 24.15.0 or newer and the pnpm version pinned in [`package.json`](package.json).
 
 ```bash
-git clone https://github.com/nelsonlaidev/zsh-web.git
+pnpm install
+pnpm env:generate
+pnpm dev
 ```
 
-2. Navigate to the project directory.
+Open [localhost:3000](http://localhost:3000). See the [environment schema](.env.schema) for optional settings.
 
-```bash
-cd zsh-web
-```
+## Under the hood
 
-3. Install dependencies.
-
-```bash
-bun install
-```
-
-4. Run the development server.
-
-```bash
-bun dev
-```
-
-## Notice
-
-The project is still under development. Therefore, the code is still messy and the features are not complete.
-
-## Under the Hood
-
-It is built using [`@zenfs/core`](https://github.com/zen-fs/core) and [`@zenfs/dom`](https://github.com/zen-fs/dom) for the file system emulation.
+[`@zenfs/core`](https://github.com/zen-fs/core) provides the virtual file system. [`@zenfs/dom`](https://github.com/zen-fs/dom) stores files and command history in IndexedDB so they persist across visits.
 
 ## Inspiration
-
-This project was inspired by the following projects:
 
 - [react-terminal](https://github.com/bony2023/react-terminal)
 - [react-terminal-ui](https://github.com/jonmbake/react-terminal-ui)
@@ -51,9 +26,3 @@ This project was inspired by the following projects:
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
-
----
-
-<p align="center">
-Made with ❤️ in Hong Kong
-</p>

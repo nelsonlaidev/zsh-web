@@ -1,0 +1,26 @@
+$schema: https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json
+
+version: '0.2'
+language: en-US
+useGitignore: true
+enableGlobDot: true
+
+dictionaryDefinitions:
+  - name: names
+    path: ./.cspell/names.txt
+  - name: tech-terms
+    path: ./.cspell/tech-terms.txt
+
+dictionaries:
+  - npm
+  - names
+  - tech-terms
+
+files:
+  - '**/*'
+
+ignorePaths:
+  - '**/.git/**'
+  - '.cspell/*.txt'
+  - pnpm-lock.yaml
+  - src/routeTree.gen.ts

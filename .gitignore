@@ -1,16 +1,21 @@
 # Dependencies
-node_modules
+node_modules/
 
-# Next.js
-.next
+# Build Output
+dist/
 
-# Misc
+# TanStack
+.tanstack/
+
+# Nitro
+.output/
+
+# Environment Variables
+.env*
+!.env.schema
+
+# Varlock
+src/env.ts
+
+# Miscellaneous
 .DS_Store
-
-# Env files
-.env*.local
-.env
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts

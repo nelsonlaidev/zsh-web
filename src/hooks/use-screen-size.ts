@@ -1,10 +1,9 @@
 import { useSyncExternalStore } from 'react'
 
-// oxlint-disable-next-line promise/prefer-await-to-callbacks
-function subscribe(callback: () => void) {
-  window.addEventListener('resize', callback)
+function subscribe(onResize: () => void) {
+  window.addEventListener('resize', onResize)
   return () => {
-    window.removeEventListener('resize', callback)
+    window.removeEventListener('resize', onResize)
   }
 }
 

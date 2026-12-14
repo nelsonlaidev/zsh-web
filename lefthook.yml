@@ -1,11 +1,16 @@
+glob_matcher: doublestar
+
 pre-commit:
   parallel: true
   jobs:
-    - name: format
-      run: bun oxfmt --no-error-on-unmatched-pattern {staged_files}
-      stage_fixed: true
+    - name: oxlint
+      glob: '**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}'
+      run: pnpm oxlint {staged_files}
 
-    - name: lint
-      glob: '*.{js,jsx,cjs,mjs,ts,tsx,cts,mts,d.ts,d.cjs,d.mts}'
-      run: bun oxlint --fix {staged_files}
-      stage_fixed: true
+    - name: oxfmt
+      glob: '**/*'
+      run: pnpm oxfmt --check --no-error-on-unmatched-pattern {staged_files}
+
+    - name: cspell
+      glob: '**/*'
+      run: pnpm cspell lint --no-progress --no-must-find-files --files {staged_files}

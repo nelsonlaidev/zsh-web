@@ -1,20 +1,10 @@
-import { defineConfig, GLOB_SRC, nextjs, react, tailwindcss } from '@nelsonlaidev/oxlint-config'
+import { defineConfig, react, tailwindcss } from '@nelsonlaidev/oxlint-config'
 
 export default defineConfig({
+  overrides: [react(), tailwindcss()],
   settings: {
     'better-tailwindcss': {
-      entryPoint: 'src/styles/globals.css',
+      entryPoint: './src/styles/index.css',
     },
   },
-  overrides: [
-    react(),
-    nextjs(),
-    tailwindcss(),
-    {
-      files: [GLOB_SRC],
-      rules: {
-        'no-await-in-loop': 'off',
-      },
-    },
-  ],
 })
