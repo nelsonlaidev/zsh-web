@@ -4,7 +4,7 @@ packages:
 allowBuilds:
   esbuild: true
   lightningcss: true
-  lefthook: false
+  lefthook: true
   workerd: true
 
 saveExact: true
