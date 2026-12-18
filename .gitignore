@@ -7,15 +7,12 @@ dist/
 # TanStack
 .tanstack/
 
-# Nitro
-.output/
+# Cloudflare
+.cloudflare/
 
 # Environment Variables
 .env*
-!.env.schema
-
-# Varlock
-src/env.ts
+!.env.example
 
 # Miscellaneous
 .DS_Store

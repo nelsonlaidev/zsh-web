@@ -8,11 +8,12 @@ You’ll need Node.js 24.15.0 or newer and the pnpm version pinned in [`package.
 
 ```bash
 pnpm install
-pnpm env:generate
+cp .env.example .env
+pnpm typegen
 pnpm dev
 ```
 
-Open [localhost:3000](http://localhost:3000). See the [environment schema](.env.schema) for optional settings.
+Open [localhost:3000](http://localhost:3000). The [environment template](.env.example) sets `VITE_SITE_URL` for local development. Set `VITE_UMAMI_URL` and `VITE_UMAMI_WEBSITE_ID` to enable analytics in production builds.
 
 ## Under the hood
 

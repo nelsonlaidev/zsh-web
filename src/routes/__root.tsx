@@ -4,7 +4,7 @@ import { TanStackDevtools } from '@tanstack/react-devtools'
 import { createRootRoute, HeadContent, Scripts } from '@tanstack/react-router'
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 
-import { ENV } from '@/env'
+import { publicEnv } from '@/env.public'
 import { MY_NAME, SITE_DESCRIPTION, SITE_TITLE, SITE_URL, TWITTER_USER_ID, TWITTER_USERNAME } from '@/lib/site'
 import appCss from '@/styles/index.css?url'
 
@@ -12,11 +12,11 @@ export const Route = createRootRoute({
   head: () => {
     const scripts: AnyRouteMatch['scripts'] = []
 
-    if (import.meta.env.PROD && ENV.UMAMI_URL && ENV.UMAMI_WEBSITE_ID) {
+    if (import.meta.env.PROD && publicEnv.VITE_UMAMI_URL && publicEnv.VITE_UMAMI_WEBSITE_ID) {
       const umamiScript = {
-        src: `${ENV.UMAMI_URL}/script.js`,
+        src: `${publicEnv.VITE_UMAMI_URL}/script.js`,
         defer: true,
-        'data-website-id': ENV.UMAMI_WEBSITE_ID,
+        'data-website-id': publicEnv.VITE_UMAMI_WEBSITE_ID,
         'data-exclude-search': 'true',
       }
 
