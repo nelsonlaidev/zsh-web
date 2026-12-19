@@ -7,5 +7,5 @@
     "tsBuildInfoFile": "./node_modules/.cache/tsconfig.tsbuildinfo"
   },
   "extends": "@nelsonlaidev/typescript-config/tanstack-start.json",
-  "include": ["**/*.ts", "**/*.tsx", ".cloudflare/types"]
+  "include": ["**/*.ts", "**/*.tsx"]
 }

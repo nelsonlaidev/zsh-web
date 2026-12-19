@@ -3,5 +3,4 @@ nelsonlai
 nelsonlaidev
 tsgolint
 umami
-workerd
 zsh-web

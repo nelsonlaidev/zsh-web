@@ -36,13 +36,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Generate Cloudflare Worker types
-        run: pnpm typegen
+      - name: Generate environment types
+        run: pnpm env:generate
 
       - name: Build
-        run: |
-          cp .env.example .env
-          pnpm build
+        run: pnpm build
 
       - parallel:
           - name: Check formatting

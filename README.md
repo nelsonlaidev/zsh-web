@@ -8,12 +8,15 @@ You’ll need Node.js 24.15.0 or newer and the pnpm version pinned in [`package.
 
 ```bash
 pnpm install
-cp .env.example .env
-pnpm typegen
+pnpm env:generate
 pnpm dev
 ```
 
-Open [localhost:3000](http://localhost:3000). The [environment template](.env.example) sets `VITE_SITE_URL` for local development. Set `VITE_UMAMI_URL` and `VITE_UMAMI_WEBSITE_ID` to enable analytics in production builds.
+Open [localhost:3000](http://localhost:3000). The [environment schema](.env.schema) sets `SITE_URL` for local development. Set `UMAMI_URL` and `UMAMI_WEBSITE_ID` to enable analytics in production builds.
+
+## Production
+
+Set `SITE_URL` to the public site URL before running `pnpm build`. Run `pnpm start` to serve the Nitro build with Node.js.
 
 ## Under the hood
 

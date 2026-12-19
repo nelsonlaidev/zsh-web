@@ -1,3 +1,8 @@
 {
-  "recommendations": ["bradlc.vscode-tailwindcss", "oxc.oxc-vscode", "streetsidesoftware.code-spell-checker"]
+  "recommendations": [
+    "bradlc.vscode-tailwindcss",
+    "oxc.oxc-vscode",
+    "streetsidesoftware.code-spell-checker",
+    "varlock.env-spec-language"
+  ]
 }

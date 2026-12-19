@@ -5,6 +5,5 @@ allowBuilds:
   esbuild: true
   lightningcss: true
   lefthook: true
-  workerd: true
 
 saveExact: true
