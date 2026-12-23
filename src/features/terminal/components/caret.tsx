@@ -1,16 +1,25 @@
-import { cn } from 'cn'
+import { cva } from 'styled-system/css'
 
 import { useWindowFocus } from '@/hooks/use-window-focus'
+
+const caretVariants = cva({
+  base: {
+    zIndex: 'caret',
+    position: 'absolute',
+    border: 'caret',
+    width: 'caretWidth',
+    height: 'caretHeight',
+  },
+  variants: {
+    focused: {
+      true: { backgroundColor: 'terminal.caret' },
+      false: { backgroundColor: 'transparent' },
+    },
+  },
+})
 
 export function Caret() {
   const isWindowFocused = useWindowFocus()
 
-  return (
-    <span
-      className={cn(
-        'absolute -z-10 h-5.5 w-2.5 border border-[#9d9d9d]',
-        isWindowFocused ? 'bg-[#9d9d9d]' : 'bg-transparent',
-      )}
-    />
-  )
+  return <span className={caretVariants({ focused: isWindowFocused })} />
 }

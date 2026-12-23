@@ -5,5 +5,9 @@ allowBuilds:
   esbuild: true
   lightningcss: true
   lefthook: true
+  '@parcel/watcher': false
 
 saveExact: true
+
+minimumReleaseAgeExclude:
+  - '@nelsonlaidev/oxlint-config@1.4.0'

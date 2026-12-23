@@ -1,3 +1,5 @@
+import { css } from 'styled-system/css'
+
 import { HOME, HOSTNAME, USERNAME } from '../zsh'
 
 type PromptProps = {
@@ -22,7 +24,7 @@ export function Prompt(props: PromptProps) {
       <span>
         {USERNAME}@{HOSTNAME} {currentPath} %&nbsp;
       </span>
-      <div className='inline break-all'>{children}</div>
+      <div className={css({ display: 'inline', wordBreak: 'break-all' })}>{children}</div>
     </div>
   )
 }

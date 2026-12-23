@@ -1,8 +1,10 @@
 codegen
 doublestar
+fontface
 lightningcss
 googlebot
 kerium
 linecap
 linejoin
+pandacss
 zenfs

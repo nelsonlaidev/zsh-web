@@ -1,4 +1,5 @@
 import { Fragment } from 'react'
+import { css } from 'styled-system/css'
 
 import { useKeyHandler } from '../hooks/use-key-handler'
 import { useTerminalContext } from '../terminal-context'
@@ -15,7 +16,18 @@ export function Terminal() {
   return (
     <>
       <TitleBar />
-      <div className='min-h-[calc(100vh-40px)] p-1 font-mono leading-6 wrap-break-word **:whitespace-pre-wrap'>
+      <div
+        className={css({
+          minHeight: 'terminalMinHeight',
+          padding: '1',
+          fontFamily: 'mono',
+          lineHeight: 'terminal',
+          overflowWrap: 'break-word',
+          '& *': {
+            whiteSpace: 'pre-wrap',
+          },
+        })}
+      >
         {showLastLoginMessage && <LastLoginMessage />}
         {content.map((line) => (
           <Fragment key={line.id}>{line.element}</Fragment>
