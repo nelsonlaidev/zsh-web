@@ -88,7 +88,7 @@ function RootDocument(props: RootDocumentProps) {
       <head>
         <HeadContent />
       </head>
-      <body className='bg-[#1e1e1e] font-sans text-white'>
+      <body>
         {children}
         <TanStackDevtools plugins={[{ name: 'TanStack Router', render: <TanStackRouterDevtoolsPanel /> }]} />
         <Scripts />

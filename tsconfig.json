@@ -1,7 +1,8 @@
 {
   "compilerOptions": {
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "styled-system/*": ["./styled-system/*"]
     },
     "types": ["vite/client", "@nelsonlaidev/typescript-config/react"],
     "tsBuildInfoFile": "./node_modules/.cache/tsconfig.tsbuildinfo"

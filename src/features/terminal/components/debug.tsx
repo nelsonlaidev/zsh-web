@@ -1,3 +1,5 @@
+import { css } from 'styled-system/css'
+
 import { DB_NAME } from '../zsh'
 
 function deleteIndexedDB() {
@@ -6,7 +8,7 @@ function deleteIndexedDB() {
 
 export function Debug() {
   return (
-    <div className='fixed right-2 bottom-2 z-50'>
+    <div className={css({ zIndex: 'debug', position: 'fixed', bottom: '2', right: '2' })}>
       <button type='button' onClick={deleteIndexedDB}>
         Delete IndexedDB
       </button>

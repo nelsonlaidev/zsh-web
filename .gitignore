@@ -10,6 +10,9 @@ dist/
 # Nitro
 .output/
 
+# Panda CSS
+styled-system/
+
 # Environment Variables
 .env*
 !.env.schema
