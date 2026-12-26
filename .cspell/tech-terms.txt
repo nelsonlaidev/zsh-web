@@ -7,4 +7,5 @@ kerium
 linecap
 linejoin
 pandacss
+wght
 zenfs

@@ -1,5 +1,7 @@
 import type { AnyRouteMatch } from '@tanstack/react-router'
 
+import geistMonoFont from '@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2?url'
+import interFont from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url'
 import { TanStackDevtools } from '@tanstack/react-devtools'
 import { createRootRoute, HeadContent, Scripts } from '@tanstack/react-router'
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
@@ -61,14 +63,8 @@ export const Route = createRootRoute({
         { rel: 'icon', type: 'image/png', href: '/favicon-16x16.png', sizes: '16x16' },
         { rel: 'icon', type: 'image/png', href: '/favicon-32x32.png', sizes: '32x32' },
         { rel: 'apple-touch-icon', type: 'image/png', href: '/apple-touch-icon.png', sizes: '180x180' },
-        { rel: 'preload', as: 'font', href: '/fonts/SF-Mono-Regular.otf', type: 'font/otf', crossOrigin: 'anonymous' },
-        {
-          rel: 'preload',
-          as: 'font',
-          href: '/fonts/SF-Pro-Display-Bold.otf',
-          type: 'font/otf',
-          crossOrigin: 'anonymous',
-        },
+        { rel: 'preload', as: 'font', href: geistMonoFont, type: 'font/woff2', crossOrigin: 'anonymous' },
+        { rel: 'preload', as: 'font', href: interFont, type: 'font/woff2', crossOrigin: 'anonymous' },
       ],
       scripts,
     }

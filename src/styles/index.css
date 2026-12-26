@@ -1,1 +1,4 @@
+@import '@fontsource-variable/geist-mono/index.css';
+@import '@fontsource-variable/inter/index.css';
+
 @layer reset, base, tokens, recipes, utilities;

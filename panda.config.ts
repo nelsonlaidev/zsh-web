@@ -9,52 +9,6 @@ export default defineConfig({
   include: ['./src/**/*.{ts,tsx}'],
   exclude: [],
   outdir: 'styled-system',
-  globalFontface: {
-    'SF Mono': [
-      {
-        src: "url('/fonts/SF-Mono-Regular.otf') format('opentype')",
-        fontWeight: 400,
-        fontDisplay: 'swap',
-      },
-      {
-        src: "url('/fonts/SF-Mono-Medium.otf') format('opentype')",
-        fontWeight: 500,
-        fontDisplay: 'swap',
-      },
-      {
-        src: "url('/fonts/SF-Mono-Semibold.otf') format('opentype')",
-        fontWeight: 600,
-        fontDisplay: 'swap',
-      },
-      {
-        src: "url('/fonts/SF-Mono-Bold.otf') format('opentype')",
-        fontWeight: 700,
-        fontDisplay: 'swap',
-      },
-    ],
-    'SF Pro Display': [
-      {
-        src: "url('/fonts/SF-Pro-Display-Regular.otf') format('opentype')",
-        fontWeight: 400,
-        fontDisplay: 'swap',
-      },
-      {
-        src: "url('/fonts/SF-Pro-Display-Medium.otf') format('opentype')",
-        fontWeight: 500,
-        fontDisplay: 'swap',
-      },
-      {
-        src: "url('/fonts/SF-Pro-Display-Semibold.otf') format('opentype')",
-        fontWeight: 600,
-        fontDisplay: 'swap',
-      },
-      {
-        src: "url('/fonts/SF-Pro-Display-Bold.otf') format('opentype')",
-        fontWeight: 700,
-        fontDisplay: 'swap',
-      },
-    ],
-  },
   globalCss: {
     body: {
       backgroundColor: 'terminal.bg',
@@ -66,8 +20,8 @@ export default defineConfig({
     extend: {
       tokens: {
         fonts: {
-          sans: { value: "'SF Pro Display', system-ui, sans-serif" },
-          mono: { value: "'SF Mono', monospace" },
+          sans: { value: "'Inter Variable', system-ui, sans-serif" },
+          mono: { value: "'Geist Mono Variable', monospace" },
         },
         colors: {
           terminal: {
